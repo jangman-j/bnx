@@ -1,0 +1,1 @@
+{"2.0.0":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/murat-akpinar/k8rs/releases/download/v2.0.0/k8rs-x86_64-unknown-linux-musl.tar.gz","sha256":"4a1691affcc7de363627f2c1986184785690a461429c30944d0b387ba2b8a6ee","bins":{"k8rs":"k8rs-x86_64-unknown-linux-musl/k8rs"}}}}}
