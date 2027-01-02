@@ -1,0 +1,1 @@
+{"0.2.1":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/typst-community/wasm-minimal-protocol/releases/download/wasi-stub-0.2.1/wasi-stub-x86_64-pc-windows-msvc.zip","sha256":"99ba255a2d59dcf31966b7bb47a141d54a94a85106d2e378dcda400c83a0b7c4","bins":{"wasi-stub":"wasi-stub-x86_64-pc-windows-msvc/wasi-stub.exe"}}}}}
